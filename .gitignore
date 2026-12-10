@@ -1,0 +1,33 @@
+CEdev/
+
+# C build artifacts
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dylib
+*.dll
+*.exe
+*.out
+*.hex
+*.map
+*.elf
+
+# Build and IDE files
+build/
+bin/
+Debug/
+Release/
+.vscode/
+.idea/
+*.user
+*.suo
+*.swp
+*~
+
+# # CMake
+# CMakeFiles/
+# CMakeCache.txt
+# cmake_install.cmake
+# Makefile
